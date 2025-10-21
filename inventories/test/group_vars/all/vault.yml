@@ -1,0 +1,6 @@
+---
+# Test Vault Variables (Encrypted)
+# Use: ansible-vault encrypt inventories/test/group_vars/all/vault.yml
+
+# vault_test_api_key: "CHANGEME"
+# vault_test_db_password: "CHANGEME"

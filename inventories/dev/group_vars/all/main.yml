@@ -1,0 +1,6 @@
+---
+# Development Environment Variables
+environment_name: "development"
+environment_type: "dev"
+
+# Add dev-specific variables here

@@ -1,0 +1,7 @@
+---
+# Production Vault Variables (Encrypted)
+# Use: ansible-vault encrypt inventories/prod/group_vars/all/vault.yml
+# CRITICAL: Encrypt immediately after adding secrets!
+
+# vault_prod_api_key: "CHANGEME"
+# vault_prod_db_password: "CHANGEME"

@@ -1,0 +1,7 @@
+---
+# Production Environment Variables
+environment_name: "production"
+environment_type: "prod"
+
+# Add prod-specific variables here
+# CAUTION: This is production - handle with care!

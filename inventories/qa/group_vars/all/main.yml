@@ -1,0 +1,6 @@
+---
+# QA Environment Variables
+environment_name: "qa"
+environment_type: "qa"
+
+# Add qa-specific variables here

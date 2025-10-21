@@ -1,0 +1,52 @@
+# Ansible
+*.retry
+.vault_pass
+vault/.vault_pass
+*.vault_password
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Logs and Reports
+reports/logs/*.log
+reports/audit/*.json
+reports/compliance/*.html
+reports/backups/*.tar.gz
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Encrypted files backup
+*.vault.bak
+group_vars/**/vault.yml.bak
+inventories/**/vault.yml.bak
+
+# Temporary files
+*.tmp
+.ansible/
+.cache/
+
+# Environment specific
+*.local
+.env

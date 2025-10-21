@@ -1,0 +1,6 @@
+---
+# QA Vault Variables (Encrypted)
+# Use: ansible-vault encrypt inventories/qa/group_vars/all/vault.yml
+
+# vault_qa_api_key: "CHANGEME"
+# vault_qa_db_password: "CHANGEME"

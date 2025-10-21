@@ -1,0 +1,6 @@
+---
+# Test Environment Variables
+environment_name: "test"
+environment_type: "test"
+
+# Add test-specific variables here

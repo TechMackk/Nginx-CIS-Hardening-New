@@ -1,0 +1,6 @@
+---
+# Development Vault Variables (Encrypted)
+# Use: ansible-vault encrypt inventories/dev/group_vars/all/vault.yml
+
+# vault_dev_api_key: "CHANGEME"
+# vault_dev_db_password: "CHANGEME"
